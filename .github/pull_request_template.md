@@ -1,7 +1,8 @@
 Closes #
 
-<!-- Links the issue and closes it on merge. No issue? Replace the line
-     above with why, e.g. "No issue: hotfix". -->
+<!-- Links the issue and closes it on merge. Leaves the issue open? Use
+     "Refs #n" instead. No issue? Replace the line above with why, e.g.
+     "No issue: hotfix". -->
 
 ## Summary
 
